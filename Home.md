@@ -9,8 +9,12 @@ Then run rvcorrect.py.
 If you want to do halpha analysis:
 you can now run halpha.py and then halpharvcorrect.py
 
-After running either of the rvcorrect
+After running either of the rvcorrects, make sure you perform rvcorrect in pyraf as shown at the top of the python files. 
 
 Now run sun_rvs.py
+
+Do this sequence for each observational run
+
+Once you've done all this for each run, run makingcatalog.py
 
 
