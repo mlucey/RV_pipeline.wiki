@@ -7,7 +7,7 @@ Then you can run fxcor_new.py (you'll have to change the templates and how you w
 Then run rvcorrect.py. 
 
 If you want to do halpha analysis:
-you can now run halpha.py and then halpharvcorrect.py
+you can now run halphafxcor.py and then halpharvcorrect.py
 
 After running either of the rvcorrects, make sure you perform rvcorrect in pyraf as shown at the top of the python files. 
 
