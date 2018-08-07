@@ -1,6 +1,6 @@
 Welcome to the RV_pipeline wiki!
 
-Each script has definitions and paths you need to change at the top to match your directory structure and data.
+Each script has definitions and paths you need to change at the top to match your directory structure.
 
 If you need to rebin the the templates so that they have the same resolution and wavelength dispersion as the data run newtemplates.py
 
