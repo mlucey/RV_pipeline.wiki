@@ -1,15 +1,16 @@
 Welcome to the RV_pipeline wiki!
 
+Each script has instructions on what you need to change at the top.
+
 If you need to rebin the the templates so that they have the same resolution and wavelength dispersion as the data run newtemplates.py
 
-Then you can run fxcor_new.py (you'll have to change the templates and how you want to deal with the halpha). 
+If you are doing Halpha analysis use the halpha branch of this repository, else, use the master branch.
+
+Run fxcor_new.py. 
 
 Then run rvcorrect.py. 
 
-If you want to do halpha analysis:
-you can now run halphafxcor.py and then halpharvcorrect.py
-
-After running either of the rvcorrects, make sure you perform rvcorrect in pyraf as shown at the top of the python files. 
+After running rvcorrect, make sure you perform rvcorrect in pyraf as shown at the top of rvcorrect.py script. 
 
 Now run sun_rvs.py
 
